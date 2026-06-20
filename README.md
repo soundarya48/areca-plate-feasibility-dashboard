@@ -18,7 +18,7 @@ This dashboard turns a real production worksheet into a decision-support tool.
 
 ## Data Source
 
-Raw data is sourced from an actual production cost worksheet (Joanna Leaf Plates, 2025), covering single-shift output across 6 plate sizes and 3 business models. The dataset was restructured into a clean, row-and-column format and expanded across 12 months with realistic seasonal variation (areca leaf shortage modeled for June–August).
+Raw data is sourced from an actual production cost worksheet, covering single-shift output across 6 plate sizes and 3 business models. The dataset was restructured into a clean, row-and-column format and expanded across 12 months with realistic seasonal variation (areca leaf shortage modeled for June–August).
 
 | File | Description |
 |---|---|
